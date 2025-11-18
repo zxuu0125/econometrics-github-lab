@@ -3,7 +3,7 @@ library(tidyverse)
 
 df <- tibble( 
   x = 1:10,
-  y = xˆ2
+  y = x^2
 )
 
 ggplot(df, aes(x, y)) + 
@@ -12,3 +12,4 @@ ggplot(df, aes(x, y)) +
 
 write_csv(df, "example_data.csv")
 
+mean(df$y)
